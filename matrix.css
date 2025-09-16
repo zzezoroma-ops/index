@@ -1,0 +1,21 @@
+.body {
+    background-color: #1b0030;
+}
+
+.header {
+    background-color: black;
+    font-size: 25px;
+    color: white;
+    font-weight: 600;
+    margin-top: -30px;
+    margin-left: -8px;
+}
+
+.p1 {
+    color: #7f5af0;
+    text-shadow: 1px 1px 10px #7f5af0;
+    text-align: center;
+    font-weight: 700;
+    font-size: 45px;
+    margin-top: 200px;
+}
